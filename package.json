@@ -1,0 +1,15 @@
+{
+  "name": "dsrkafuu.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redirect page for DSRKafuU GitHub Pages.",
+  "license": "AGPL-3.0",
+  "author": "DSRKafuU (https://dsrkafuu.net)",
+  "type": "module",
+  "scripts": {
+    "fmt": "oxfmt"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.73.0"
+  }
+}
